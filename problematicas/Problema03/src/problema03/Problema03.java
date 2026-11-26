@@ -6,7 +6,7 @@ package problema03;
 
 /**
  *
- * @author SALASC
+ * @author Carlos
  */
 public class Problema03 {
 
@@ -15,6 +15,17 @@ public class Problema03 {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        
+        int contador = 1;
+        int suma = 2;
+        
+        while (suma <= 26){
+            
+            suma = (contador * contador) + 1;
+            contador = contador + 1;
+            System.out.printf("%d\n", suma);
+        }
+        
     }
     
 }
